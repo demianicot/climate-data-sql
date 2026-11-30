@@ -14,7 +14,7 @@ A normalized MySQL relational database and automated SQL ETL (EXTRACT, TRANSFORM
 * Weather Event Classification: 1,314 rows
 * Weather Stations: 206 stations
 
-## Scripts
+## Snippet of Scripts
 * Loading Script 
 <img width="700" height="900" alt="1795579402754" src="https://github.com/user-attachments/assets/0e36ca53-fdcb-4fa8-b4d9-21dd66083821" />
 
